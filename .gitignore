@@ -10,3 +10,12 @@ share/
 Lib/
 lib/
 site-packages/
+
+data/
+*.csv
+*.xlsx
+*.json
+*.parquet
+*.zip
+*.pickle
+*.pkl
