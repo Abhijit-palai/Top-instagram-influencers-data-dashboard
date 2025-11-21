@@ -2,6 +2,11 @@ insta-env/
 venv/
 env/
 __pycache__/
-*.pyc
 .ipynb_checkpoints/
+*.pyc
+*.pkl
 .DS_Store
+share/
+Lib/
+lib/
+site-packages/
