@@ -1,21 +1,64 @@
-insta-env/
+# ---------------------------
+# Python / Data Science Ignore
+# ---------------------------
+
+# Virtual environments
 venv/
 env/
-__pycache__/
-.ipynb_checkpoints/
-*.pyc
-*.pkl
-.DS_Store
-share/
-Lib/
-lib/
-site-packages/
+*/venv/
+*/env/
+*/Scripts/
+insta-env/
+netflix-env/
+stock-env/
+TCS-env/
 
+# VSCode environment folders
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data files (avoid heavy pushes)
 data/
+*/data/
 *.csv
 *.xlsx
+*.xls
 *.json
 *.parquet
-*.zip
 *.pickle
 *.pkl
+
+# Output and generated files
+output/
+outputs/
+reports/
+plots/
+figures/
+images/
+*.png
+*.jpg
+*.jpeg
+
+# Logs
+*.log
+
+# Environment files
+.env
+.DS_Store
+
+# Build / Packaging
+build/
+dist/
+*.egg-info/
+
+# OS files
+Thumbs.db
